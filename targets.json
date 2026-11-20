@@ -4578,9 +4578,9 @@
         "name": "Titan Dynamics",
         "tx_dual": {
             "lr2021_gemini_stm32h7_tx": {
-                "product_name": "Titan Dynamics LR2021 STM32H7 Gemini TX",
-                "lua_name": "TD LR2021-G TX",
-                "layout_file": "TD LR2021 STM32H7 Gemini TX.json",
+                "product_name": "Titan Dynamics Atlas TX",
+                "lua_name": "TD Atlas TX",
+                "layout_file": "TD Atlas TX.json",
                 "upload_methods": ["dfu"],
                 "min_version": "4.3.0-TD",
                 "platform": "stm32",
@@ -4591,9 +4591,9 @@
         },
         "rx_dual": {
             "lr2021_gemini_stm32h7_rx": {
-                "product_name": "Titan Dynamics LR2021 STM32H7 Gemini RX",
-                "lua_name": "TD LR2021-G RX",
-                "layout_file": "TD LR2021 STM32H7 Gemini RX.json",
+                "product_name": "Titan Dynamics Atlas RX",
+                "lua_name": "TD Atlas RX",
+                "layout_file": "TD Atlas RX.json",
                 "upload_methods": ["dfu"],
                 "min_version": "4.3.0-TD",
                 "platform": "stm32",
@@ -4602,9 +4602,9 @@
                 "usb": {"app": {"vendorId": 4617, "productId": 1}}
             },
             "lr2021_gemini_lite_stm32f4_rx": {
-                "product_name": "Titan Dynamics Lite RX",
-                "lua_name": "TD Lite RX",
-                "layout_file": "TD LR2021 STM32F4 Lite RX.json",
+                "product_name": "Titan Dynamics Atlas Lite RX",
+                "lua_name": "TD Atlas Lite RX",
+                "layout_file": "TD Atlas Lite RX.json",
                 "upload_methods": ["dfu"],
                 "min_version": "4.4.0-TD",
                 "platform": "stm32",

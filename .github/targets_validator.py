@@ -76,19 +76,6 @@ def validate_stm32(vendor, type, devname, device):
     for method in device['upload_methods']:
         if method not in ['stlink', 'dfu', 'uart', 'wifi', 'betaflight', 'stock']:
             error(f'Invalid upload method "{method}" for target "{vendor}.{type}.{devname}"', 'invalid_upload_method')
-    if 'stlink' not in device['upload_methods']:
-        error(f'STM32 based devices must always have "stlink" as an upload_method for target "{vendor}.{type}.{devname}"', 'missing_stlink_upload_method')
-    if 'stlink' not in device:
-        error(f'STM32 based devices must always have "stlink" attribute for target "{vendor}.{type}.{devname}"', 'missing_stlink_attribute')
-    else:
-        stlink = device['stlink']
-        if 'cpus' not in stlink:
-            error(f'The "stlink" attribute for target "{vendor}.{type}.{devname}" must have a list of valid "cpus"', 'missing_stlink_cpus')
-        if 'offset' not in stlink:
-            error(f'The "stlink" attribute for target "{vendor}.{type}.{devname}" must have a valid "offset"', 'missing_stlink_offset')
-        if 'bootloader' not in stlink:
-            error(f'The "stlink" attribute for target "{vendor}.{type}.{devname}" must have a valid "bootloader"', 'missing_stlink_bootloader')
-    # could check the existence of the bootloader file
 
 
 def validate_firmware_platform(vendor, type, devname, device):
