@@ -4578,9 +4578,9 @@
         "name": "Titan Dynamics",
         "tx_dual": {
             "lr2021_gemini_stm32h7_tx": {
-                "product_name": "Titan Dynamics Atlas TX",
-                "lua_name": "TD Atlas TX",
-                "layout_file": "TD Atlas TX.json",
+                "product_name": "Titan Dynamics Atlas Pro TX",
+                "lua_name": "TD Atlas Pro TX",
+                "layout_file": "TD Atlas Pro TX.json",
                 "upload_methods": ["dfu"],
                 "min_version": "4.3.0-TD",
                 "platform": "stm32",
@@ -4591,9 +4591,9 @@
         },
         "rx_dual": {
             "lr2021_gemini_stm32h7_rx": {
-                "product_name": "Titan Dynamics Atlas RX",
-                "lua_name": "TD Atlas RX",
-                "layout_file": "TD Atlas RX.json",
+                "product_name": "Titan Dynamics Atlas Pro RX",
+                "lua_name": "TD Atlas Pro RX",
+                "layout_file": "TD Atlas Pro RX.json",
                 "upload_methods": ["dfu"],
                 "min_version": "4.3.0-TD",
                 "platform": "stm32",

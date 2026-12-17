@@ -40,15 +40,15 @@
   "power_default": 0,
   "power_control": 0,
   "power_values": [
-    23,
-    31,
-    37,
+    20,
+    28,
+    34,
     43
   ],
   "power_values_dual": [
-    -23,
-    -15,
-    -9,
-    -3
+    -10,
+    -2,
+    4,
+    10
   ]
 }
